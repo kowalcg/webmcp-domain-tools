@@ -44,6 +44,10 @@ Shopify's default `search_shop_policies_and_faqs` tool answers from the store's 
 
 Entries are created programmatically: `metaobjectCreate` with type `shopify--qa-pair` (fields `question`, `answer`). The type auto-provisions on first create.
 
+## Two doors, one brain
+
+TapeGeeks also runs a human-facing AI chat concierge ("Tappy" — a Storefront MCP client; proprietary, not in this repo). The WebMCP tools here are the second door into the same knowledge: humans get conversation, visiting agents get instant $0 tool calls — and both read the same `webmcp-data.json`. Update a price, a sizing rule or a shipping fact once, and the human door, the agent door and Shopify's FAQ tool all stay in sync. That's the pattern we'd encourage: encode the brain once, serve it through every interface.
+
 ## Install on your own Shopify store
 
 1. Adapt `webmcp-data.json` (or the inline data) to your products, guides and policies.
