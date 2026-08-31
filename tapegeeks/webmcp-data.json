@@ -1,0 +1,700 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-08-31",
+  "base": "https://tapegeeks.com",
+  "products": {
+    "k_tape_roll": {
+      "title": "TapeGeeks Premium Kinesiology Tape 2\" (5cm) Roll",
+      "url": "/products/2-5cm-tg-k-tape",
+      "price_cad": 19.99,
+      "form": "roll",
+      "notes": "Waterproof, hypoallergenic, latex-free, drug-free. 5cm x 5m. Stays on 3-5 days including showers. Many colours."
+    },
+    "k_tape_precut": {
+      "title": "TapeGeeks Precut Kinesiology Tape 2\" (5cm) Strips",
+      "url": "/products/2-tg-precut-k-tape",
+      "price_cad": 19.99,
+      "form": "precut",
+      "notes": "Pre-cut I-strips with rounded corners. Easiest option for first-time tapers and self-application."
+    },
+    "k_tape_6pack": {
+      "title": "TapeGeeks Kinesiology Tape 6-Pack",
+      "url": "/products/tg-k-tape-6-pack",
+      "price_cad": 99.98,
+      "form": "roll",
+      "notes": "Best value per roll for regular tapers, coaches and clinics."
+    },
+    "k_tape_bulk": {
+      "title": "TapeGeeks Kinesiology Tape Bulk Roll (35-70 applications)",
+      "url": "/products/2-tg-kinesiology-tape-bulk-roll",
+      "price_cad": 99.98,
+      "form": "bulk_roll",
+      "notes": "Clinic bulk roll."
+    },
+    "athletic_tape": {
+      "title": "TapeGeeks Athletic Sports Tape (rigid)",
+      "url": "/products/tg-athletic-sports-tape",
+      "price_cad": 5.59,
+      "form": "roll",
+      "notes": "Non-elastic rigid strapping tape for firm joint restriction (ankles, wrists, fingers). Apply over foam underwrap."
+    },
+    "foam_underwrap": {
+      "title": "TapeGeeks Foam Underwrap (Pre-Wrap, non-adhesive)",
+      "url": "/products/tg-foam-underwrap-non-adhesive",
+      "price_cad": 5.59,
+      "form": "roll",
+      "notes": "Protects skin under rigid athletic tape; makes removal comfortable."
+    },
+    "finger_tape": {
+      "title": "TapeGeeks Weightlifting Tape (Finger Tape)",
+      "url": "/products/tg-elastic-adhesive-bandage-copy",
+      "price_cad": 5.59,
+      "form": "roll",
+      "notes": "Thin firm tape for grip and finger/thumb/palm protection in lifting, CrossFit, climbing."
+    },
+    "cohesive_bandage": {
+      "title": "TapeGeeks Cohesive Bandage Wrap (self-adhesive)",
+      "url": "/products/tg-1-5-cohesive-bandage-wrap",
+      "price_cad": 5.99,
+      "form": "roll",
+      "notes": "Sticks to itself, not skin. Compression, holding ice packs, securing dressings."
+    },
+    "kt_scissors": {
+      "title": "TapeGeeks Kinesiology Taping Scissors",
+      "url": "/products/tg-kinesiology-taping-scissors",
+      "price_cad": 34.99,
+      "form": "tool",
+      "notes": "Non-stick coated Japanese stainless steel blades, manufactured in Taiwan. Rounded tips; cuts kinesiology tape cleanly without gumming up. A clinic favourite - money-back guarantee if not happy (admin@tapegeeks.com)."
+    },
+    "runners_kit": {
+      "title": "TapeGeeks Runner's Kit",
+      "url": "/products/runners-kit",
+      "price_cad": 71.96,
+      "form": "kit",
+      "notes": "Kinesiology tape + nasal strips + mouth tape bundle for runners."
+    },
+    "kids_nasal": {
+      "title": "TapeGeeks Breathe+ Kids Nasal Strips",
+      "url": "/products/tg-nasal-strips-kids",
+      "price_cad": 16.99,
+      "form": "pack",
+      "notes": "Ages 5+. Drug-free, latex-free, gentle adhesive sized for smaller noses. Standard and fun designs (Unicorn & Dino)."
+    },
+    "adult_nasal": {
+      "title": "TapeGeeks Nasal Strips (adult)",
+      "url": "/products/tapegeeks-nasal-strips",
+      "price_cad": 15.99,
+      "form": "pack",
+      "notes": "Drug-free flexible strips across the nose bridge. Better sleep, less snoring, easier breathing during exercise. Beige or black; 2-pack available."
+    },
+    "adult_nasal_2pack": {
+      "title": "TapeGeeks Nasal Strips 2-Pack",
+      "url": "/products/tg-nasal-strips-2pack",
+      "price_cad": 28.78,
+      "form": "pack",
+      "notes": "Two packs, beige + black."
+    },
+    "mouth_tape": {
+      "title": "TapeGeeks Breathe+ Mouth Tape",
+      "url": "/products/tg-mouthtape",
+      "price_cad": 15.99,
+      "form": "pack",
+      "notes": "Hypoallergenic, latex-free strip worn over the lips during sleep to encourage nasal breathing. Adults. Not for people with nasal congestion, breathing disorders or sleep apnea without doctor approval."
+    },
+    "family_sleep_kit": {
+      "title": "TapeGeeks Family Sleep Kit",
+      "url": "/products/family-sleep-kit",
+      "price_cad": 42.99,
+      "form": "kit",
+      "notes": "Mouth tape + adult nasal strips + kids nasal strips."
+    }
+  },
+  "collections": {
+    "kinesiology_tape": "/collections/kinesiology-tape",
+    "athletic_tape": "/collections/athletic-tape",
+    "bandages": "/collections/cohesive-bandages",
+    "nasal_strips": "/collections/nasal-strips",
+    "mouth_tape": "/collections/mouth-tape",
+    "sleep": "/collections/sleep-collection",
+    "bundles": "/collections/bundles"
+  },
+  "guides": {
+    "foot_heel": [
+      {
+        "title": "Kinesiology tape for plantar fasciitis (step-by-step)",
+        "url": "/blogs/news/kinesiology-tape-plantar-fasciitis",
+        "keywords": [
+          "plantar",
+          "fasciitis",
+          "arch"
+        ]
+      },
+      {
+        "title": "Plantar fasciitis and how to treat it",
+        "url": "/blogs/news/plantar-fasciitis-and-how-to-treat-it",
+        "keywords": [
+          "plantar",
+          "fasciitis"
+        ]
+      },
+      {
+        "title": "Kinesiology taping for heel pain",
+        "url": "/blogs/news/kinesiology-taping-for-heel-pain",
+        "keywords": [
+          "heel"
+        ]
+      },
+      {
+        "title": "Turf toe: what it is and how to tape it",
+        "url": "/blogs/news/turf-toe-whats-turf-toe-and-how-to-tape-it",
+        "keywords": [
+          "turf toe",
+          "toe"
+        ]
+      }
+    ],
+    "ankle": [
+      {
+        "title": "How to tape a lateral ankle sprain (and prevent it)",
+        "url": "/blogs/news/how-do-you-tape-for-lateral-ankle-sprain-and-how-to-prevent-it",
+        "keywords": [
+          "sprain",
+          "lateral",
+          "roll"
+        ]
+      },
+      {
+        "title": "Why do I keep spraining my ankle?",
+        "url": "/blogs/news/why-do-i-keep-spraining-my-ankle",
+        "keywords": [
+          "sprain",
+          "recurring"
+        ]
+      },
+      {
+        "title": "Peroneal tendonitis: symptoms, causes, treatment",
+        "url": "/blogs/news/peroneal-tendonitis-symptoms-causes-treatment-options",
+        "keywords": [
+          "peroneal",
+          "tendonitis",
+          "outside"
+        ]
+      }
+    ],
+    "shin_calf": [
+      {
+        "title": "Kinesiology tape for shin splints",
+        "url": "/blogs/news/kinesiology-tape-shin-splints",
+        "keywords": [
+          "shin",
+          "splints"
+        ]
+      },
+      {
+        "title": "How do you treat shin splints?",
+        "url": "/blogs/news/how-do-you-treat-shin-splints",
+        "keywords": [
+          "shin",
+          "splints"
+        ]
+      },
+      {
+        "title": "How to tape for Achilles tendonitis",
+        "url": "/blogs/news/how-to-tape-for-achilles-tendonitis",
+        "keywords": [
+          "achilles",
+          "tendon"
+        ]
+      },
+      {
+        "title": "Calf strain: causes, symptoms, treatments",
+        "url": "/blogs/news/calf-strain-causes-symptoms-available-treatments",
+        "keywords": [
+          "calf",
+          "strain"
+        ]
+      }
+    ],
+    "knee": [
+      {
+        "title": "Patellar taping: kinesiology tape on the knee",
+        "url": "/blogs/news/patellar-taping-how-to-apply-kinesiology-tape-on-the-knee",
+        "keywords": [
+          "patella",
+          "knee",
+          "kneecap"
+        ]
+      },
+      {
+        "title": "Runner's knee: symptoms, causes, treatments",
+        "url": "/blogs/news/runner-s-knee-symptoms-causes-available-treatments",
+        "keywords": [
+          "runner",
+          "patellofemoral"
+        ]
+      },
+      {
+        "title": "Kinesiology tape IT band guide",
+        "url": "/blogs/news/kinesiology-tape-it-band-guide",
+        "keywords": [
+          "it band",
+          "iliotibial",
+          "outside knee"
+        ]
+      }
+    ],
+    "hip_it_band": [
+      {
+        "title": "Kinesiology tape IT band guide",
+        "url": "/blogs/news/kinesiology-tape-it-band-guide",
+        "keywords": [
+          "it band",
+          "iliotibial"
+        ]
+      },
+      {
+        "title": "How to apply kinesiology tape for IT band or lateral hip pain",
+        "url": "/blogs/news/how-to-apply-kinesiology-tape-for-it-band-pain-or-lateral-hip-pain-1",
+        "keywords": [
+          "hip",
+          "lateral",
+          "it band"
+        ]
+      },
+      {
+        "title": "SI joint pain: causes, symptoms, treatments",
+        "url": "/blogs/news/si-joint-pain-causes-symptoms-treatment-options",
+        "keywords": [
+          "si joint",
+          "sacroiliac"
+        ]
+      }
+    ],
+    "hamstring_quad": [
+      {
+        "title": "Hamstring strain: treatments and kinesiology taping",
+        "url": "/blogs/news/hamstring-strain-available-treatments-kinesiology-taping",
+        "keywords": [
+          "hamstring"
+        ]
+      },
+      {
+        "title": "Quad strain: causes, symptoms, treatments",
+        "url": "/blogs/news/quad-strain-causes-symptoms-treatments",
+        "keywords": [
+          "quad",
+          "quadriceps",
+          "thigh"
+        ]
+      }
+    ],
+    "groin": [
+      {
+        "title": "Everything to know about groin strain",
+        "url": "/blogs/news/everything-to-know-about-groin-strain",
+        "keywords": [
+          "groin",
+          "adductor"
+        ]
+      }
+    ],
+    "lower_back": [
+      {
+        "title": "Lower back pain: causes, symptoms, treatments",
+        "url": "/blogs/news/lower-back-pain-causes-symptoms-available-treatments",
+        "keywords": [
+          "lower back",
+          "lumbar"
+        ]
+      },
+      {
+        "title": "SI joint pain: causes, symptoms, treatments",
+        "url": "/blogs/news/si-joint-pain-causes-symptoms-treatment-options",
+        "keywords": [
+          "si joint"
+        ]
+      },
+      {
+        "title": "Kinesiology tape for pregnancy",
+        "url": "/blogs/news/how-to-apply-kinesiology-tape-for-pregnancy",
+        "keywords": [
+          "pregnancy",
+          "maternity",
+          "belly"
+        ]
+      }
+    ],
+    "upper_back_neck": [
+      {
+        "title": "Kinesiology taping for neck pain",
+        "url": "/blogs/news/kinesiology-taping-for-neck-pain",
+        "keywords": [
+          "neck"
+        ]
+      },
+      {
+        "title": "Upper back pain: causes, treatment, prevention",
+        "url": "/blogs/news/upper-back-pain-causes-treatment-and-prevention",
+        "keywords": [
+          "upper back",
+          "trapezius"
+        ]
+      },
+      {
+        "title": "Working from home? Avoid common WFH aches and pains",
+        "url": "/blogs/news/working-from-home-here-s-how-to-avoid-common-wfh-aches-pains-2",
+        "keywords": [
+          "posture",
+          "desk"
+        ]
+      }
+    ],
+    "shoulder": [
+      {
+        "title": "Tape your shoulders for impingement and better posture",
+        "url": "/blogs/news/how-to-tape-your-shoulders-for-impingement-and-improve-your-posture",
+        "keywords": [
+          "impingement",
+          "posture"
+        ]
+      },
+      {
+        "title": "Rotator cuff tear: causes, symptoms, treatment",
+        "url": "/blogs/news/rotator-cuff-tear-causes-symptoms-treatment",
+        "keywords": [
+          "rotator cuff"
+        ]
+      },
+      {
+        "title": "How to tape for AC joint sprain",
+        "url": "/blogs/news/how-do-you-tape-for-ac-joint-sprain",
+        "keywords": [
+          "ac joint",
+          "acromioclavicular"
+        ]
+      },
+      {
+        "title": "Most common shoulder injuries",
+        "url": "/blogs/news/what-are-the-most-common-shoulder-injuries",
+        "keywords": [
+          "shoulder"
+        ]
+      },
+      {
+        "title": "Biceps tendinitis: symptoms, causes, treatments",
+        "url": "/blogs/news/biceps-tendinitis-symptoms-causes-treatments",
+        "keywords": [
+          "biceps",
+          "tendinitis"
+        ]
+      }
+    ],
+    "elbow": [
+      {
+        "title": "How to apply kinesiology tape for tennis elbow",
+        "url": "/blogs/news/how-to-apply-kinesiology-tape-for-tennis-elbow",
+        "keywords": [
+          "tennis elbow",
+          "lateral epicondylitis"
+        ]
+      },
+      {
+        "title": "Kinesiology taping for golfer's elbow",
+        "url": "/blogs/news/kinesiology-taping-for-golfer-s-elbow",
+        "keywords": [
+          "golfer",
+          "medial epicondylitis"
+        ]
+      },
+      {
+        "title": "Elbow pain from weightlifting",
+        "url": "/blogs/news/how-to-deal-with-elbow-pain-from-weightlifting",
+        "keywords": [
+          "weightlifting",
+          "lifting"
+        ]
+      },
+      {
+        "title": "Tricep strain: causes, symptoms, treatments",
+        "url": "/blogs/news/tricep-strain-causes-symptoms-treatments",
+        "keywords": [
+          "tricep"
+        ]
+      }
+    ],
+    "wrist_hand": [
+      {
+        "title": "Wrist taping: how to tape a wrist",
+        "url": "/blogs/news/wrist-taping-how-to-tape-a-wrist",
+        "keywords": [
+          "wrist"
+        ]
+      },
+      {
+        "title": "Wrist pain: causes, treatment, prevention",
+        "url": "/blogs/news/wrist-pain-causes-treatment-prevention",
+        "keywords": [
+          "wrist"
+        ]
+      },
+      {
+        "title": "Carpal tunnel treatments",
+        "url": "/blogs/news/what-are-the-available-carpal-tunnel-treatments",
+        "keywords": [
+          "carpal tunnel"
+        ]
+      }
+    ],
+    "fingers_thumb": [
+      {
+        "title": "Thumb taping: how to tape a sprained thumb",
+        "url": "/blogs/news/thumb-taping-how-to-tape-a-sprained-thumb",
+        "keywords": [
+          "thumb",
+          "sprain"
+        ]
+      }
+    ],
+    "abdomen": [
+      {
+        "title": "Abdominal strain: symptoms, home remedies, prevention",
+        "url": "/blogs/news/abdominal-strain-symptoms-home-remedies-and-prevention",
+        "keywords": [
+          "abdominal",
+          "core"
+        ]
+      }
+    ],
+    "general": [
+      {
+        "title": "KT tape application chart (all body areas)",
+        "url": "/blogs/news/kt-tape-application-chart",
+        "keywords": [
+          "chart",
+          "overview"
+        ]
+      },
+      {
+        "title": "How to tape different areas of the body",
+        "url": "/blogs/news/how-to-tape-different-areas-of-the-body",
+        "keywords": [
+          "overview"
+        ]
+      },
+      {
+        "title": "8 tips for applying kinesiology tape (FAQ)",
+        "url": "/blogs/news/8-tips-for-applying-kinesiology-tape-find-answers-to-commonly-asked-questions",
+        "keywords": [
+          "tips",
+          "how to apply"
+        ]
+      },
+      {
+        "title": "Kinesiology taping tension guidelines",
+        "url": "/blogs/news/kinesiology-taping-tension-guidelines",
+        "keywords": [
+          "tension",
+          "stretch"
+        ]
+      },
+      {
+        "title": "How to make different kinesiology tape cuts",
+        "url": "/blogs/news/how-to-make-different-kinesiology-tape-cuts",
+        "keywords": [
+          "cuts",
+          "I strip",
+          "Y strip",
+          "fan"
+        ]
+      },
+      {
+        "title": "Kinesiology tape for sensitive skin (hypoallergenic)",
+        "url": "/blogs/news/kinesiology-tape-sensitive-skin-hypoallergenic",
+        "keywords": [
+          "sensitive",
+          "rash",
+          "allergy"
+        ]
+      },
+      {
+        "title": "Got a kinesiology tape rash? Don't panic",
+        "url": "/blogs/news/got-a-kinesiology-tape-rash-dont-panic",
+        "keywords": [
+          "rash",
+          "irritation"
+        ]
+      },
+      {
+        "title": "Who should NOT use kinesiology tape",
+        "url": "/blogs/news/who-should-not-be-using-kinesiology-tape",
+        "keywords": [
+          "contraindications",
+          "safety"
+        ]
+      },
+      {
+        "title": "When to tape vs when to see a physio",
+        "url": "/blogs/news/when-to-tape-vs-when-to-see-a-physio",
+        "keywords": [
+          "physio",
+          "clinic"
+        ]
+      },
+      {
+        "title": "Can you shower with KT tape?",
+        "url": "/blogs/news/can-you-shower-with-kt-tape",
+        "keywords": [
+          "shower",
+          "water",
+          "swim"
+        ]
+      },
+      {
+        "title": "Athletic tape vs kinesiology tape",
+        "url": "/blogs/news/athletic-tape-vs-kinesiology-tape",
+        "keywords": [
+          "athletic",
+          "rigid",
+          "difference"
+        ]
+      },
+      {
+        "title": "Kinesiology taping guide PDF for clinics",
+        "url": "/blogs/news/kinesiology-taping-guide-pdf-for-clinics",
+        "keywords": [
+          "pdf",
+          "clinic"
+        ]
+      },
+      {
+        "title": "Kinesiology tapes for runners",
+        "url": "/blogs/news/kinesiology-tapes-for-runners",
+        "keywords": [
+          "runner",
+          "running"
+        ]
+      },
+      {
+        "title": "5K race taping tips",
+        "url": "/blogs/news/5k-race-taping-tips",
+        "keywords": [
+          "race",
+          "5k"
+        ]
+      }
+    ],
+    "breathing": [
+      {
+        "title": "Nasal strips vs mouth tape: which one?",
+        "url": "/blogs/news/nasal-strips-vs-mouth-tape",
+        "keywords": [
+          "compare"
+        ]
+      },
+      {
+        "title": "Mouth tape + nasal strips together: the Breathe+ sleep stack",
+        "url": "/blogs/news/mouth-tape-nasal-strips-together-breathe-plus-sleep-stack",
+        "keywords": [
+          "stack",
+          "together"
+        ]
+      },
+      {
+        "title": "Breathe+ Kids nasal strips: better sleep and focus",
+        "url": "/blogs/news/breathe-plus-kids-nasal-strips-better-sleep-focus",
+        "keywords": [
+          "kids"
+        ]
+      },
+      {
+        "title": "Kids nasal strips for better sleep and congestion relief",
+        "url": "/blogs/news/kids-nasal-strips-for-better-sleep-congestion-relief",
+        "keywords": [
+          "kids",
+          "congestion"
+        ]
+      },
+      {
+        "title": "Adult nasal strips buying guide (snoring, sleep)",
+        "url": "/blogs/news/adult-nasal-strips-buying-guide-snoring-sleep-2026",
+        "keywords": [
+          "adult",
+          "snoring"
+        ]
+      },
+      {
+        "title": "How to stop mouth breathing at night",
+        "url": "/blogs/news/how-to-stop-mouth-breathing-at-night",
+        "keywords": [
+          "mouth breathing"
+        ]
+      },
+      {
+        "title": "How to stop snoring (Canada guide)",
+        "url": "/blogs/news/how-to-stop-snoring-canada-guide",
+        "keywords": [
+          "snoring"
+        ]
+      },
+      {
+        "title": "Best mouth tape for sleeping",
+        "url": "/blogs/news/best-mouth-tape-for-sleeping",
+        "keywords": [
+          "mouth tape"
+        ]
+      },
+      {
+        "title": "Do nasal strips work? Clinical insight",
+        "url": "/blogs/news/do-nasal-strips-really-work-clinical-insight-into-nasal-breathing-vs-mouth-breathing",
+        "keywords": [
+          "evidence"
+        ]
+      }
+    ]
+  },
+  "shipping": {
+    "CA": {
+      "ships_from": "Oakville, Ontario warehouse (domestic)",
+      "free_shipping_threshold": "Free standard shipping on orders over $50 CAD",
+      "under_threshold": "$7.99 flat rate under $50 CAD",
+      "standard_transit": "3-7 business days",
+      "expedited": "2-3 business days, available at checkout",
+      "duties": "None - domestic shipment, no customs or duties",
+      "currency": "CAD"
+    },
+    "US": {
+      "ships_from": "Lewiston, New York warehouse (domestic)",
+      "free_shipping_threshold": "Free standard shipping on orders over $35 USD",
+      "under_threshold": "Calculated at checkout",
+      "standard_transit": "5-10 business days",
+      "expedited": "Available at checkout",
+      "duties": "None - shipped domestically from within the USA, no customs, brokerage or duties",
+      "currency": "USD"
+    },
+    "OTHER": {
+      "ships_from": null,
+      "note": "TapeGeeks currently ships to Canada and the USA only. Outside those countries, TapeGeeks products are available on Amazon in the UK and EU (search 'TapeGeeks').",
+      "duties": "n/a"
+    },
+    "returns": "Unopened items can be returned within 30 days of purchase. Email admin@tapegeeks.com with your order number. Exchanges: contact admin@tapegeeks.com within 30 days.",
+    "contact": "admin@tapegeeks.com, Monday-Friday 9 AM-5 PM Eastern, replies within 1 business day"
+  },
+  "wholesale": {
+    "eligible": [
+      "physiotherapy and chiropractic clinics",
+      "athletic therapists and trainers",
+      "gyms and CrossFit boxes",
+      "pharmacies and sports stores",
+      "sports teams, schools and clubs",
+      "corporate wellness programs",
+      "any business serving patients or athletes"
+    ],
+    "minimums": "Minimum order: 10 rolls of kinesiology tape, 12 rolls of athletic tape, or 24 mouth tape packs",
+    "apply_url": "/pages/wholesale",
+    "faire": "Retail buyers can also order through Faire (faire.com) - search TapeGeeks",
+    "contact": "greg@tapegeeks.com - include your business name, type and estimated monthly volume",
+    "pricing_note": "Wholesale accounts get 40% off all purchases; after $1,000 in spend it automatically increases to 50% off all purchases.",
+    "clinic_resource": "Free co-branded kinesiology taping guide PDF for clinics: /blogs/news/kinesiology-taping-guide-pdf-for-clinics",
+    "distributor": "For distributor accounts, contact admin@tapegeeks.com."
+  }
+}
