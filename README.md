@@ -1,5 +1,7 @@
 # Domain Tools for WebMCP — the layer Shopify can't ship for you
 
+Ready-made tools that let AI assistants answer product questions on a Shopify store, such as which tape to use or what hat size to buy. Live on tapegeeks.com and geartopdesign.com.
+
 **Live on two real stores:** [tapegeeks.com](https://tapegeeks.com) (kinesiology tape & sleep products) and [geartopdesign.com](https://geartopdesign.com) (UPF 50+ sun hats). Open ChatGPT's desktop browser or Chrome with WebMCP and `document.modelContext.getTools()` returns **15 tools on each** — Shopify's 10 defaults plus the 5 domain tools in this repo.
 
 ## The idea
@@ -73,4 +75,4 @@ await mc.executeTool(t, JSON.stringify({
 // → precut kinesiology tape + why + 4 taping-guide URLs, and an on-page panel
 ```
 
-Built by [Greg Kowalczyk](https://gregkowalczyk.com) (TapeGeeks Inc. / GearTOP, Oakville, Canada) with Claude Code. MIT licensed — take the pattern, ship your own clerk.
+Built by [Greg Kowalczyk](https://gregkowalczyk.com) (TapeGeeks Inc. / GearTOP, Oakville, Canada). MIT licensed — take the pattern, ship your own clerk.
