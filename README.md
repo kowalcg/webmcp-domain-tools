@@ -2,6 +2,10 @@
 
 Ready-made tools that let AI assistants answer product questions on a Shopify store, such as which tape to use or what hat size to buy. Live on tapegeeks.com and geartopdesign.com.
 
+![An AI assistant on tapegeeks.com calls recommend_tape_for_use_case and gets a tape recommendation for plantar fasciitis](docs/screenshot.jpg)
+
+*A live call to `recommend_tape_for_use_case` on tapegeeks.com. The store's own pop-up (bottom left) shows the same answer.*
+
 **Live on two real stores:** [tapegeeks.com](https://tapegeeks.com) (kinesiology tape & sleep products) and [geartopdesign.com](https://geartopdesign.com) (UPF 50+ sun hats). Open ChatGPT's desktop browser or Chrome with WebMCP and `document.modelContext.getTools()` returns **15 tools on each** — Shopify's 10 defaults plus the 5 domain tools in this repo.
 
 ## The idea
